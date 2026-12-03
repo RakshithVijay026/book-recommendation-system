@@ -121,3 +121,25 @@ Run this command from the generated deployment directory.
 **Rakshith**  
 Data Science & Machine Learning  
 [GitHub](https://github.com/)
+
+## Application Preview
+
+### Home Page
+![Application Home Page](assets/app_home.png)
+
+### Personalized Recommendations
+![Personalized Recommendations](assets/personalized_recommendations.png)
+
+### Explore Books
+![Explore Books](assets/explore_books.png)
+
+## Additional Visualizations
+
+### Book Rating Distribution
+![Book Rating Distribution](assets/book_rating_distribution.png)
+
+### Highest Rated Books
+![Highest Rated Books](assets/popular_books_highest_rated.png)
+
+### Most Rated Books
+![Most Rated Books](assets/popular_books_most_rated.png)
