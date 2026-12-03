@@ -133,11 +133,6 @@ Data Science & Machine Learning
 ### Explore Books
 ![Explore Books](assets/explore_books.png)
 
-## Additional Visualizations
-
-### Book Rating Distribution
-![Book Rating Distribution](assets/book_rating_distribution.png)
-
 ### Highest Rated Books
 ![Highest Rated Books](assets/popular_books_highest_rated.png)
 
